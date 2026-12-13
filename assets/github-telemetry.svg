@@ -1,0 +1,110 @@
+<svg width="1200" height="236" viewBox="0 0 1200 236" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="telClip">
+      <rect x="1" y="1" width="1198" height="234" rx="24"/>
+    </clipPath>
+    <linearGradient id="telBg" x1="0" y1="0" x2="1200" y2="236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070C17"/>
+      <stop offset=".55" stop-color="#0B1325"/>
+      <stop offset="1" stop-color="#101226"/>
+    </linearGradient>
+    <linearGradient id="telBorder" x1="0" y1="0" x2="1200" y2="236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78A9FF"/>
+      <stop offset=".5" stop-color="#8D82EA"/>
+      <stop offset="1" stop-color="#58D8B0"/>
+    </linearGradient>
+    <pattern id="telGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" stroke="#B6CDFF" stroke-opacity=".05"/>
+    </pattern>
+    <filter id="telGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#telClip)">
+    <rect width="1200" height="236" fill="url(#telBg)"/>
+    <rect width="1200" height="236" fill="url(#telGrid)"/>
+
+    <!-- Left Telemetry Column -->
+    <text x="32" y="34" fill="#78A9FF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5" letter-spacing="1.8">00 / LIVE GITHUB TELEMETRY &amp; LANGUAGE FOOTPRINT</text>
+    <g transform="translate(608 23)">
+      <rect width="156" height="20" rx="10" fill="#58D8B0" fill-opacity=".1" stroke="#58D8B0" stroke-opacity=".34"/>
+      <circle cx="13" cy="10" r="3.5" fill="#58D8B0" filter="url(#telGlow)">
+        <animate attributeName="opacity" values=".35;1;.35" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="13.5" fill="#9BF0D5" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.2" letter-spacing="1">SYNCED · 2026-12-14</text>
+    </g>
+
+    <!-- 4 Metric Glass Cards -->
+    <g transform="translate(32 54)">
+      <rect width="174" height="86" rx="14" fill="#78A9FF" fill-opacity=".06" stroke="#78A9FF" stroke-opacity=".28"/>
+      <text x="16" y="23" fill="#78A9FF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8" letter-spacing="1.2">SHIPPED SYSTEMS</text>
+      <text x="16" y="56" fill="#F6F8FD" font-family="Inter,Segoe UI,-apple-system,BlinkMacSystemFont,sans-serif" font-size="28" font-weight="750" letter-spacing="-1">05</text>
+      <text x="16" y="73" fill="#8C9FB8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.2">Live Web &amp; APIs</text>
+    </g>
+
+    <g transform="translate(218 54)">
+      <rect width="174" height="86" rx="14" fill="#8D82EA" fill-opacity=".06" stroke="#8D82EA" stroke-opacity=".28"/>
+      <text x="16" y="23" fill="#B2A8F9" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8" letter-spacing="1.2">PUBLIC REPOS</text>
+      <text x="16" y="56" fill="#F6F8FD" font-family="Inter,Segoe UI,-apple-system,BlinkMacSystemFont,sans-serif" font-size="28" font-weight="750" letter-spacing="-1">16</text>
+      <text x="16" y="73" fill="#8C9FB8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.2">github.com/mayank2OP</text>
+    </g>
+
+    <g transform="translate(404 54)">
+      <rect width="174" height="86" rx="14" fill="#58D8B0" fill-opacity=".06" stroke="#58D8B0" stroke-opacity=".28"/>
+      <text x="16" y="23" fill="#79E4C2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8" letter-spacing="1.2">INDEXED COMMITS</text>
+      <text x="16" y="56" fill="#F6F8FD" font-family="Inter,Segoe UI,-apple-system,BlinkMacSystemFont,sans-serif" font-size="28" font-weight="750" letter-spacing="-1">125+</text>
+      <text x="16" y="73" fill="#8C9FB8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.2">Continuous Delivery</text>
+    </g>
+
+    <g transform="translate(590 54)">
+      <rect width="174" height="86" rx="14" fill="#F0C065" fill-opacity=".06" stroke="#F0C065" stroke-opacity=".28"/>
+      <text x="16" y="23" fill="#F5CF85" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8" letter-spacing="1.2">PRIMARY STACK</text>
+      <text x="16" y="56" fill="#F6F8FD" font-family="Inter,Segoe UI,-apple-system,BlinkMacSystemFont,sans-serif" font-size="23" font-weight="750" letter-spacing="-0.8">Polyglot</text>
+      <text x="16" y="73" fill="#8C9FB8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.2">Java · TS · Python</text>
+    </g>
+
+    <!-- Segmented Language Footprint Bar -->
+    <g transform="translate(32 158)">
+      <text y="10" fill="#8EA2BE" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.2" letter-spacing="1.2">CODEBASE DISTRIBUTION ACROSS SOURCE REPOS</text>
+      <rect y="20" width="732" height="10" rx="5" fill="#FFFFFF" fill-opacity=".07"/>
+      <rect x="0" y="20" width="181" height="10" rx="5" fill="#F0C065"/>
+      <rect x="184" y="20" width="177" height="10" rx="2" fill="#78A9FF"/>
+      <rect x="364" y="20" width="121" height="10" rx="2" fill="#8D82EA"/>
+      <rect x="488" y="20" width="112" height="10" rx="2" fill="#58D8B0"/>
+      <rect x="603" y="20" width="88" height="10" rx="2" fill="#DDA56F"/>
+      <rect x="694" y="20" width="38" height="10" rx="5" fill="#6F829D"/>
+
+      <!-- Legend -->
+      <circle cx="5" cy="48" r="4" fill="#F0C065"/>
+      <text x="14" y="51.5" fill="#D4DFEF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9">Java 24.7%</text>
+      <circle cx="105" cy="48" r="4" fill="#78A9FF"/>
+      <text x="114" y="51.5" fill="#D4DFEF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9">TypeScript 24.2%</text>
+      <circle cx="239" cy="48" r="4" fill="#8D82EA"/>
+      <text x="248" y="51.5" fill="#D4DFEF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9">CSS 16.6%</text>
+      <circle cx="333" cy="48" r="4" fill="#58D8B0"/>
+      <text x="342" y="51.5" fill="#D4DFEF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9">Python 15.3%</text>
+      <circle cx="445" cy="48" r="4" fill="#DDA56F"/>
+      <text x="454" y="51.5" fill="#D4DFEF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9">JavaScript 12.0%</text>
+      <circle cx="585" cy="48" r="4" fill="#6F829D"/>
+      <text x="594" y="51.5" fill="#9FB1CA" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9">HTML/SQL/Docker 7.1%</text>
+    </g>
+
+    <!-- Right Manifesto Glass Card -->
+    <g transform="translate(792 22)">
+      <rect width="376" height="192" rx="18" fill="#FFFFFF" fill-opacity=".035" stroke="#D2E0FF" stroke-opacity=".16"/>
+      <line x1="20" y1="1" x2="280" y2="1" stroke="#FFFFFF" stroke-opacity=".2"/>
+      <text x="22" y="28" fill="#78A9FF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.5" letter-spacing="1.6">POINT OF VIEW</text>
+      <text x="22" y="58" fill="#F2F6FD" font-family="Inter,Segoe UI,-apple-system,BlinkMacSystemFont,sans-serif" font-size="16" font-weight="650" letter-spacing="-0.3">Not another layer of noise.</text>
+      <text x="22" y="83" fill="#B8C8E0" font-family="Georgia,'Times New Roman',serif" font-size="15.5" font-style="italic">Clear, considered digital products</text>
+      <text x="22" y="105" fill="#9EB0CA" font-family="Inter,Segoe UI,-apple-system,BlinkMacSystemFont,sans-serif" font-size="13.5">where interaction, engineering,</text>
+      <text x="22" y="125" fill="#9EB0CA" font-family="Inter,Segoe UI,-apple-system,BlinkMacSystemFont,sans-serif" font-size="13.5">and purpose move as one system.</text>
+
+      <line x1="22" y1="145" x2="354" y2="145" stroke="#D2E0FF" stroke-opacity=".12"/>
+      <text x="22" y="170" fill="#8EA2BE" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.5" letter-spacing="1">VERCEL · RENDER · CLOUDFLARE · NEON · DOCKER</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="234" rx="24" stroke="url(#telBorder)" stroke-opacity=".3" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,85 @@
+<svg width="586" height="360" viewBox="0 0 586 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="c4Clip"><rect x="1" y="1" width="584" height="358" rx="24"/></clipPath>
+    <linearGradient id="c4Bg" x1="0" y1="0" x2="586" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#110E08"/>
+      <stop offset=".6" stop-color="#1C160C"/>
+      <stop offset="1" stop-color="#281F0E"/>
+    </linearGradient>
+    <radialGradient id="c4Glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(490 60) rotate(90) scale(230)">
+      <stop stop-color="#F0C065" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#110E08" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="c4Grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" stroke="#F0C065" stroke-opacity=".06"/>
+    </pattern>
+    <filter id="c4Blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#c4Clip)">
+    <rect width="586" height="360" fill="url(#c4Bg)"/>
+    <rect width="586" height="360" fill="url(#c4Grid)"/>
+    <ellipse cx="490" cy="60" rx="240" ry="180" fill="url(#c4Glow)"/>
+    <line x1="26" y1="2" x2="360" y2="2" stroke="#FFFFFF" stroke-opacity=".22"/>
+
+    <!-- Top Meta -->
+    <text x="28" y="38" fill="#F0C065" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600" letter-spacing="1.4">04 / CONCURRENCY · LEDGER</text>
+    <g transform="translate(414 22)">
+      <rect width="144" height="24" rx="12" fill="#F0C065" fill-opacity=".12" stroke="#F0C065" stroke-opacity=".4"/>
+      <circle cx="15" cy="12" r="3.5" fill="#F0C065" filter="url(#c4Blur)">
+        <animate attributeName="opacity" values=".35;1;.35" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
+      </circle>
+      <text x="26" y="15.8" fill="#FCE7BC" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5" letter-spacing="1">UUID ROW LOCKS</text>
+    </g>
+
+    <!-- Header -->
+    <text x="28" y="82" fill="#F6F8FD" font-family="Inter,Segoe UI,-apple-system,BlinkMacSystemFont,sans-serif" font-size="34" font-weight="750" letter-spacing="-1.2">PayPulse</text>
+    <text x="28" y="109" fill="#F5D99D" font-family="Georgia,'Times New Roman',serif" font-size="16.5" font-style="italic">Every balance movement, provable.</text>
+    <text x="28" y="135" fill="#C4B699" font-family="Inter,Segoe UI,-apple-system,BlinkMacSystemFont,sans-serif" font-size="13.5">Double-entry virtual wallet with row locking &amp; idempotent retries.</text>
+
+    <!-- Micro-UI Panel -->
+    <g transform="translate(28 152)">
+      <rect width="530" height="144" rx="16" fill="#0C0905" fill-opacity=".86" stroke="#F0C065" stroke-opacity=".24"/>
+
+      <!-- Left Balance Box -->
+      <rect x="14" y="14" width="174" height="116" rx="12" fill="#211A0C" fill-opacity=".86" stroke="#F0C065" stroke-opacity=".24"/>
+      <text x="28" y="36" fill="#F0C065" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9" letter-spacing="1.2">WALLET BALANCE</text>
+      <text x="28" y="74" fill="#FFF7E6" font-family="Inter,Segoe UI,-apple-system,BlinkMacSystemFont,sans-serif" font-size="31" font-weight="750" letter-spacing="-1">600 GC</text>
+      <rect x="28" y="94" width="146" height="22" rx="6" fill="#F0C065" fill-opacity=".12" stroke="#F0C065" stroke-opacity=".28"/>
+      <text x="101" y="108.5" text-anchor="middle" fill="#FAE4B4" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9">ZERO-SUM · NET Δ = 0</text>
+
+      <!-- Right Double-Entry Ledger -->
+      <text x="206" y="34" fill="#BFA87E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5" letter-spacing="1.2">DOUBLE-ENTRY TRANSACTION</text>
+      <text x="512" y="34" text-anchor="end" fill="#F0C065" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5" font-weight="700">ATOMIC COMMIT</text>
+
+      <!-- Debit Row -->
+      <rect x="206" y="45" width="306" height="24" rx="6" fill="#FFFFFF" fill-opacity=".04"/>
+      <text x="218" y="61" fill="#D0C2A4" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">DEBIT · System Treasury</text>
+      <text x="502" y="61" text-anchor="end" fill="#F0A388" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="700">-100 GC</text>
+
+      <!-- Credit Row -->
+      <rect x="206" y="75" width="306" height="24" rx="6" fill="#F0C065" fill-opacity=".08" stroke="#F0C065" stroke-opacity=".22"/>
+      <text x="218" y="91" fill="#ECE0C4" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">CREDIT · User Wallet</text>
+      <text x="502" y="91" text-anchor="end" fill="#F0C065" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="700">+100 GC</text>
+
+      <!-- Status Chips -->
+      <rect x="206" y="107" width="96" height="21" rx="6" fill="#F0C065" fill-opacity=".16" stroke="#F0C065" stroke-opacity=".4"/>
+      <text x="254" y="121" text-anchor="middle" fill="#FFE9BA" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.6">201 CREATED</text>
+
+      <rect x="310" y="107" width="96" height="21" rx="6" fill="#FFFFFF" fill-opacity=".05" stroke="#FFFFFF" stroke-opacity=".16"/>
+      <text x="358" y="121" text-anchor="middle" fill="#D9CEB4" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.6">200 REPLAY</text>
+
+      <rect x="414" y="107" width="98" height="21" rx="6" fill="#FFFFFF" fill-opacity=".05" stroke="#F0A388" stroke-opacity=".3"/>
+      <text x="463" y="121" text-anchor="middle" fill="#F2B49F" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.6">409 CONFLICT</text>
+    </g>
+
+    <!-- Footer Bar -->
+    <line x1="28" y1="312" x2="558" y2="312" stroke="#FFFFFF" stroke-opacity=".09"/>
+    <text x="28" y="336" fill="#C7B99D" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5">Java 21 · Spring Boot 4 · PostgreSQL 16 · Docker</text>
+    <text x="558" y="336" text-anchor="end" fill="#F0C065" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1">SWAGGER API ↗</text>
+  </g>
+  <rect x="1" y="1" width="584" height="358" rx="24" stroke="#F0C065" stroke-opacity=".34" stroke-width="1.5"/>
+</svg>

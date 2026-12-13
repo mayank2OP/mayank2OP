@@ -1,0 +1,164 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="tmClip"><rect x="1" y="1" width="1198" height="298" rx="24"/></clipPath>
+    <linearGradient id="tmBg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B14"/>
+      <stop offset=".5" stop-color="#0B1222"/>
+      <stop offset="1" stop-color="#101124"/>
+    </linearGradient>
+    <linearGradient id="tmBorder" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78A9FF"/>
+      <stop offset=".35" stop-color="#8D82EA"/>
+      <stop offset=".7" stop-color="#58D8B0"/>
+      <stop offset="1" stop-color="#DDA56F"/>
+    </linearGradient>
+    <pattern id="tmGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" stroke="#A8C5FF" stroke-opacity=".05"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#tmClip)">
+    <rect width="1200" height="300" fill="url(#tmBg)"/>
+    <rect width="1200" height="300" fill="url(#tmGrid)"/>
+
+    <text x="32" y="37" fill="#78A9FF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5" letter-spacing="1.8">03 / TECHNOLOGY CONSTELLATION</text>
+    <text x="1168" y="37" text-anchor="end" fill="#8B9EB8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5" letter-spacing="1.5">5 CORE STACK DOMAINS</text>
+
+    <!-- Col 1: Languages -->
+    <g transform="translate(32 58)">
+      <rect width="216" height="214" rx="18" fill="#78A9FF" fill-opacity=".045" stroke="#78A9FF" stroke-opacity=".28"/>
+      <text x="16" y="27" fill="#78A9FF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.8" letter-spacing="1.2">01 · LANGUAGES</text>
+      <line x1="16" y1="39" x2="200" y2="39" stroke="#78A9FF" stroke-opacity=".18"/>
+      <g transform="translate(12 50)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#78A9FF" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#78A9FF"/><text x="22" y="15.5" fill="#E6EFFD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">TypeScript</text>
+      </g>
+      <g transform="translate(12 80)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#78A9FF" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#78A9FF"/><text x="22" y="15.5" fill="#E6EFFD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Python</text>
+      </g>
+      <g transform="translate(12 110)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#78A9FF" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#78A9FF"/><text x="22" y="15.5" fill="#E6EFFD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Java 21</text>
+      </g>
+      <g transform="translate(12 140)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#78A9FF" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#78A9FF"/><text x="22" y="15.5" fill="#E6EFFD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">JavaScript</text>
+      </g>
+      <g transform="translate(12 170)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#78A9FF" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#78A9FF"/><text x="22" y="15.5" fill="#E6EFFD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">SQL</text>
+      </g>
+    </g>
+
+    <!-- Col 2: Frontend & UI -->
+    <g transform="translate(262 58)">
+      <rect width="216" height="214" rx="18" fill="#8D82EA" fill-opacity=".045" stroke="#8D82EA" stroke-opacity=".28"/>
+      <text x="16" y="27" fill="#B2A8F9" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.8" letter-spacing="1.2">02 · FRONTEND &amp; UI</text>
+      <line x1="16" y1="39" x2="200" y2="39" stroke="#8D82EA" stroke-opacity=".18"/>
+      <g transform="translate(12 50)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#8D82EA" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#8D82EA"/><text x="22" y="15.5" fill="#ECE9FD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Next.js 16</text>
+      </g>
+      <g transform="translate(12 80)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#8D82EA" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#8D82EA"/><text x="22" y="15.5" fill="#ECE9FD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">React 19</text>
+      </g>
+      <g transform="translate(12 110)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#8D82EA" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#8D82EA"/><text x="22" y="15.5" fill="#ECE9FD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Tailwind CSS</text>
+      </g>
+      <g transform="translate(12 140)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#8D82EA" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#8D82EA"/><text x="22" y="15.5" fill="#ECE9FD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Vite · HTML5/CSS3</text>
+      </g>
+      <g transform="translate(12 170)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#8D82EA" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#8D82EA"/><text x="22" y="15.5" fill="#ECE9FD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Installable PWA</text>
+      </g>
+    </g>
+
+    <!-- Col 3: Backend & Systems -->
+    <g transform="translate(492 58)">
+      <rect width="216" height="214" rx="18" fill="#58D8B0" fill-opacity=".045" stroke="#58D8B0" stroke-opacity=".28"/>
+      <text x="16" y="27" fill="#58D8B0" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.8" letter-spacing="1.2">03 · BACKEND &amp; APIS</text>
+      <line x1="16" y1="39" x2="200" y2="39" stroke="#58D8B0" stroke-opacity=".18"/>
+      <g transform="translate(12 50)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#58D8B0" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#58D8B0"/><text x="22" y="15.5" fill="#E3FAF3" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">FastAPI</text>
+      </g>
+      <g transform="translate(12 80)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#58D8B0" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#58D8B0"/><text x="22" y="15.5" fill="#E3FAF3" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Spring Boot &amp; JPA</text>
+      </g>
+      <g transform="translate(12 110)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#58D8B0" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#58D8B0"/><text x="22" y="15.5" fill="#E3FAF3" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">REST / OpenAPI</text>
+      </g>
+      <g transform="translate(12 140)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#58D8B0" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#58D8B0"/><text x="22" y="15.5" fill="#E3FAF3" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">SQLAlchemy · Pydantic</text>
+      </g>
+      <g transform="translate(12 170)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#58D8B0" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#58D8B0"/><text x="22" y="15.5" fill="#E3FAF3" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">JWT · Argon2 · OAuth</text>
+      </g>
+    </g>
+
+    <!-- Col 4: AI, ML & RAG -->
+    <g transform="translate(722 58)">
+      <rect width="216" height="214" rx="18" fill="#F0C065" fill-opacity=".045" stroke="#F0C065" stroke-opacity=".28"/>
+      <text x="16" y="27" fill="#F0C065" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.8" letter-spacing="1.2">04 · AI, ML &amp; RAG</text>
+      <line x1="16" y1="39" x2="200" y2="39" stroke="#F0C065" stroke-opacity=".18"/>
+      <g transform="translate(12 50)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#F0C065" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#F0C065"/><text x="22" y="15.5" fill="#FAF1DF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">CrewAI Multi-Agent</text>
+      </g>
+      <g transform="translate(12 80)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#F0C065" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#F0C065"/><text x="22" y="15.5" fill="#FAF1DF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Gemini · Groq</text>
+      </g>
+      <g transform="translate(12 110)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#F0C065" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#F0C065"/><text x="22" y="15.5" fill="#FAF1DF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">ChromaDB · RAG</text>
+      </g>
+      <g transform="translate(12 140)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#F0C065" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#F0C065"/><text x="22" y="15.5" fill="#FAF1DF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">scikit-learn · SHAP</text>
+      </g>
+      <g transform="translate(12 170)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#F0C065" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#F0C065"/><text x="22" y="15.5" fill="#FAF1DF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">pandas · NumPy</text>
+      </g>
+    </g>
+
+    <!-- Col 5: Data & Delivery -->
+    <g transform="translate(952 58)">
+      <rect width="216" height="214" rx="18" fill="#DDA56F" fill-opacity=".045" stroke="#DDA56F" stroke-opacity=".28"/>
+      <text x="16" y="27" fill="#E6B280" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.8" letter-spacing="1.2">05 · DATA &amp; DELIVERY</text>
+      <line x1="16" y1="39" x2="200" y2="39" stroke="#DDA56F" stroke-opacity=".18"/>
+      <g transform="translate(12 50)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#DDA56F" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#DDA56F"/><text x="22" y="15.5" fill="#F9EDE2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">PostgreSQL (Neon)</text>
+      </g>
+      <g transform="translate(12 80)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#DDA56F" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#DDA56F"/><text x="22" y="15.5" fill="#F9EDE2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">MySQL</text>
+      </g>
+      <g transform="translate(12 110)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#DDA56F" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#DDA56F"/><text x="22" y="15.5" fill="#F9EDE2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Docker &amp; Compose</text>
+      </g>
+      <g transform="translate(12 140)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#DDA56F" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#DDA56F"/><text x="22" y="15.5" fill="#F9EDE2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Vercel · Render · CF</text>
+      </g>
+      <g transform="translate(12 170)">
+        <rect width="192" height="24" rx="7" fill="#FFFFFF" fill-opacity=".04" stroke="#DDA56F" stroke-opacity=".18"/>
+        <circle cx="12" cy="12" r="3" fill="#DDA56F"/><text x="22" y="15.5" fill="#F9EDE2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">pytest · JUnit · test</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="298" rx="24" stroke="url(#tmBorder)" stroke-opacity=".3" stroke-width="1.5"/>
+</svg>

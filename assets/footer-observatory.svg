@@ -1,0 +1,46 @@
+<svg width="1200" height="148" viewBox="0 0 1200 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="ftClip"><rect x="1" y="1" width="1198" height="146" rx="24"/></clipPath>
+    <linearGradient id="ftBg" x1="0" y1="0" x2="1200" y2="148" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B14"/>
+      <stop offset=".5" stop-color="#0C1427"/>
+      <stop offset="1" stop-color="#131227"/>
+    </linearGradient>
+    <linearGradient id="ftLine" x1="32" y1="122" x2="1168" y2="122" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78A9FF" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#78A9FF"/>
+      <stop offset=".55" stop-color="#8D82EA"/>
+      <stop offset=".8" stop-color="#58D8B0"/>
+      <stop offset="1" stop-color="#DDA56F" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ftOrb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1090 40) rotate(90) scale(160)">
+      <stop stop-color="#78A9FF" stop-opacity=".28"/>
+      <stop offset=".5" stop-color="#8D82EA" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="ftGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ftClip)">
+    <rect width="1200" height="148" fill="url(#ftBg)"/>
+    <ellipse cx="1090" cy="40" rx="210" ry="130" fill="url(#ftOrb)"/>
+
+    <text x="36" y="40" fill="#78A9FF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5" letter-spacing="1.8">HAVE AN AMBITIOUS PROBLEM?</text>
+    <text x="36" y="84" fill="#F6F8FD" font-family="Inter,Segoe UI,-apple-system,BlinkMacSystemFont,sans-serif" font-size="36" font-weight="720" letter-spacing="-1.2">Let's make it <tspan fill="#9BBDFB" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-weight="400">real.</tspan></text>
+
+    <text x="1164" y="54" text-anchor="end" fill="#DDE6F6" font-family="Georgia,'Times New Roman',serif" font-size="16" font-style="italic">Good software should be useful first — and impressive because it works.</text>
+    <text x="1164" y="84" text-anchor="end" fill="#8194B0" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5" letter-spacing="1.4">MAYANK RAWAT · FULL-STACK DEVELOPER · 2026</text>
+
+    <!-- Animated Photon Track -->
+    <path d="M36 118H1164" stroke="url(#ftLine)" stroke-opacity=".4" stroke-width="1.5"/>
+    <circle cx="36" cy="118" r="4.5" fill="#78A9FF" filter="url(#ftGlow)">
+      <animate attributeName="cx" values="36;1164" dur="5.8s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#78A9FF;#8D82EA;#58D8B0;#DDA56F" dur="5.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="5.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <rect x="1" y="1" width="1198" height="146" rx="24" stroke="#9AB8F5" stroke-opacity=".26" stroke-width="1.5"/>
+</svg>

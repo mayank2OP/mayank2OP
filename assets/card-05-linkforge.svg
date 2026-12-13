@@ -1,0 +1,73 @@
+<svg width="586" height="360" viewBox="0 0 586 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="c5Clip"><rect x="1" y="1" width="584" height="358" rx="24"/></clipPath>
+    <linearGradient id="c5Bg" x1="0" y1="0" x2="586" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#110B0E"/>
+      <stop offset=".6" stop-color="#1A1115"/>
+      <stop offset="1" stop-color="#271918"/>
+    </linearGradient>
+    <radialGradient id="c5Glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(490 60) rotate(90) scale(230)">
+      <stop stop-color="#DDA56F" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#110B0E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="c5Grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" stroke="#DDA56F" stroke-opacity=".06"/>
+    </pattern>
+    <filter id="c5Blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#c5Clip)">
+    <rect width="586" height="360" fill="url(#c5Bg)"/>
+    <rect width="586" height="360" fill="url(#c5Grid)"/>
+    <ellipse cx="490" cy="60" rx="240" ry="180" fill="url(#c5Glow)"/>
+    <line x1="26" y1="2" x2="360" y2="2" stroke="#FFFFFF" stroke-opacity=".22"/>
+
+    <!-- Top Meta -->
+    <text x="28" y="38" fill="#E6B280" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600" letter-spacing="1.4">05 / BACKEND · SYSTEM DESIGN</text>
+    <g transform="translate(418 22)">
+      <rect width="140" height="24" rx="12" fill="#DDA56F" fill-opacity=".12" stroke="#DDA56F" stroke-opacity=".4"/>
+      <circle cx="15" cy="12" r="3.5" fill="#DDA56F" filter="url(#c5Blur)">
+        <animate attributeName="opacity" values=".35;1;.35" dur="2.2s" begin="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="26" y="15.8" fill="#F6DBC1" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5" letter-spacing="1">8.2ms REDIRECT</text>
+    </g>
+
+    <!-- Header -->
+    <text x="28" y="82" fill="#F6F8FD" font-family="Inter,Segoe UI,-apple-system,BlinkMacSystemFont,sans-serif" font-size="34" font-weight="750" letter-spacing="-1.2">LinkForge</text>
+    <text x="28" y="109" fill="#ECC7A4" font-family="Georgia,'Times New Roman',serif" font-size="16.5" font-style="italic">Small links. Serious systems.</text>
+    <text x="28" y="135" fill="#BFA899" font-family="Inter,Segoe UI,-apple-system,BlinkMacSystemFont,sans-serif" font-size="13.5">Base62 URL platform with JWT access control, analytics &amp; Docker.</text>
+
+    <!-- Micro-UI Panel -->
+    <g transform="translate(28 152)">
+      <rect width="530" height="144" rx="16" fill="#0D080A" fill-opacity=".86" stroke="#DDA56F" stroke-opacity=".24"/>
+
+      <!-- Input URL Pill -->
+      <rect x="18" y="16" width="494" height="34" rx="9" fill="#FFFFFF" fill-opacity=".045" stroke="#DDA56F" stroke-opacity=".22"/>
+      <rect x="26" y="23" width="54" height="20" rx="5" fill="#DDA56F" fill-opacity=".15"/>
+      <text x="53" y="36.5" text-anchor="middle" fill="#F2C89E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="8.8" font-weight="700">INPUT</text>
+      <text x="92" y="37" fill="#BCA798" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5">https://portfolio.dev/projects/secure-system-design</text>
+
+      <!-- Compression Track -->
+      <line x1="265" y1="50" x2="265" y2="86" stroke="#DDA56F" stroke-opacity=".42" stroke-width="1.5"/>
+      <circle cx="265" cy="56" r="4" fill="#DDA56F" filter="url(#c5Blur)">
+        <animate attributeName="cy" values="55;82;55" dur="1.9s" repeatCount="indefinite"/>
+      </circle>
+      <text x="282" y="72" fill="#C9A88A" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9" letter-spacing="1.2">BASE62 ENCODE · JWT AUTH GATE</text>
+
+      <!-- Output Short URL -->
+      <rect x="18" y="86" width="494" height="42" rx="10" fill="#DDA56F" fill-opacity=".1" stroke="#DDA56F" stroke-opacity=".42"/>
+      <text x="34" y="112" fill="#FFF0E0" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="750">lf.to/8xK2</text>
+      <rect x="336" y="96" width="164" height="22" rx="6" fill="#DDA56F" fill-opacity=".18"/>
+      <text x="418" y="110.5" text-anchor="middle" fill="#F8DEC3" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9">READY · CLICK ANALYTICS</text>
+    </g>
+
+    <!-- Footer Bar -->
+    <line x1="28" y1="312" x2="558" y2="312" stroke="#FFFFFF" stroke-opacity=".09"/>
+    <text x="28" y="336" fill="#C4AEA0" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5">Java 21 · Spring Boot · MySQL · JWT · Docker</text>
+    <text x="558" y="336" text-anchor="end" fill="#E6B280" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1">LAUNCH LIVE ↗</text>
+  </g>
+  <rect x="1" y="1" width="584" height="358" rx="24" stroke="#DDA56F" stroke-opacity=".34" stroke-width="1.5"/>
+</svg>
